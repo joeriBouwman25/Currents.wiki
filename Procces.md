@@ -10,6 +10,8 @@ in de introductie week werden ons de verschillende opdracht cases voorgelegd. Mi
 
 Ik had gelijk allerlei ideeën voor animaties en interactie dus heb ik de volgende schetsen gemaakt;
 
+<img src="https://raw.githubusercontent.com/joeriBouwman25/Currents/main/images/schets%201.png" height="600"> <img src="https://raw.githubusercontent.com/joeriBouwman25/Currents/main/images/schets%202.png" height="600">
+
 Het lastigste zou worden om de paarse stroken te laten uitwijken voor de bal, maar allereerst moest de bal mijn muis gaan volgen. dit heb ik weten te bereiken door een grid van 100! divjes te maken en per div een positie aan de bal te geven. dit was nog best lastig maar uiteindelijk was het mij gelukt. De volgende stap was om de het te laten lijken alsof de bal door de paarse stroken heen bewoog. Dit wist ik te bereiken met de volgende regel code:
 
 ```div:hover {
