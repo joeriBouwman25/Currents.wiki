@@ -131,5 +131,6 @@ Uiteindelijk heb ik nog twee songteksten bewerkt met css, ik heb hierbij gekeken
 * https://developer.mozilla.org/en-US/docs/Web/CSS/animation-iteration-count?retiredLocale=nl
  
 * https://css-tricks.com/snippets/css/star-wars-crawl-text/
- * https://codepen.io/joeribouwman25/pen/yLPGZMa?editors=1100
+
+* https://codepen.io/joeribouwman25/pen/yLPGZMa?editors=1100
 
