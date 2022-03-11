@@ -113,3 +113,21 @@ deze week heb ik helaas minder kunnen doen dan ik had gehoopt door onverwachte z
 Ook heb ik de letters op de vinyl plaat "gespanified" waardoor ik ze om de plaat heen kon vouwen, in eerste instantie probeerde ik dit met een svg en text-path maar na wat advies ben ik toch met spans aan de slag gegaan omdat dit efficienter werkt.
 
 Uiteindelijk heb ik nog twee songteksten bewerkt met css, ik heb hierbij gekeken naar verschillende transform types.
+
+# bronnen
+
+* https://css-tricks.com/radial-gradient-recipes/
+
+* https://fontsgeek.com/fonts/Microgramma-D-Extended-Bold
+
+* https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Backgrounds_and_Borders/Using_multiple_backgrounds
+
+* https://css-tricks.com/the-state-of-changing-gradients-with-css-transitions-and-animations/
+
+* https://codepen.io/shooft
+
+* https://developer.mozilla.org/en-US/docs/Web/CSS/animation-iteration-count?retiredLocale=nl
+ 
+* https://css-tricks.com/snippets/css/star-wars-crawl-text/
+ * https://codepen.io/joeribouwman25/pen/yLPGZMa?editors=1100
+
