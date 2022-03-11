@@ -134,3 +134,9 @@ Uiteindelijk heb ik nog twee songteksten bewerkt met css, ik heb hierbij gekeken
 
 * https://codepen.io/joeribouwman25/pen/yLPGZMa?editors=1100
 
+* https://stackoverflow.com/questions/5978239/anyway-to-have-a-label-respond-to-focus-css
+
+* https://www.w3schools.com/cssref/pr_background-blend-mode.asp
+
+* https://stackoverflow.com/questions/4801181/vertically-and-horizontally-centering-text-in-circle-in-css-like-iphone-notific
+
