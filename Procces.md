@@ -116,6 +116,8 @@ Uiteindelijk heb ik nog twee songteksten bewerkt met css, ik heb hierbij gekeken
 
 # bronnen
 
+* https://css-tricks.com/how-to-map-mouse-position-in-css/
+
 * https://css-tricks.com/radial-gradient-recipes/
 
 * https://fontsgeek.com/fonts/Microgramma-D-Extended-Bold
